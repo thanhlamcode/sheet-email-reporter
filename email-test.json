@@ -1,0 +1,5 @@
+{
+  "to": "recipient@example.com",
+  "subject": "Meeting Notes - Project Name - DD/MM/YYYY",
+  "htmlBody": "<p>Dear [recipients],</p><p>Sample HTML body here.</p>"
+}
